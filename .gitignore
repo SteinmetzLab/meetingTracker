@@ -1,0 +1,27 @@
+# Secrets: API keys, HF token, SMTP settings. See config.example.json.
+config.json
+config.*.json
+!config.example.json
+
+# Lab content: trainee records, meeting summaries and transcripts
+trainees/
+oneoff_meetings/
+lab_knowledge/
+outlooks/
+userLogs/
+
+# Logs (contain transcript excerpts, names and paths)
+*.log
+
+# One-off scripts that name specific trainees and meetings
+oneoff_process_*.py
+rerun_pipeline.py
+scratch.py
+
+# Local tooling and caches
+.claude/settings.local.json
+__pycache__/
+.pytest_cache/
+*.lnk
+*.wav
+*.m4a
